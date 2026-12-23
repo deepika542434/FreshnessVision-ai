@@ -4,7 +4,7 @@ Intelligent food freshness detection and quality inspection workbench featuring 
 
 ## Live Application
 
-- **Working Frontend URL:** [https://ais-pre-qkrcojdha3bfepvukhdnli-391543778229.asia-northeast1.run.app](https://ais-pre-qkrcojdha3bfepvukhdnli-391543778229.asia-northeast1.run.app)
+- **Working Frontend URL:**https://freshvision-ai-6907.ai.studio/
 
 ---
 
